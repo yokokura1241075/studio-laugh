@@ -105,3 +105,7 @@ img{max-width:100%;height:auto}.hs img{height:100%}
 @media(min-width:760px){.kg{grid-template-columns:repeat(3,1fr);gap:14px}}
 .lbo{position:fixed;inset:0;z-index:99;background:rgba(30,22,18,.88);display:flex;align-items:center;justify-content:center;padding:16px;cursor:zoom-out}
 .lbo img{max-width:100%;max-height:100%;object-fit:contain;border-radius:8px}
+
+.igi{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round;flex:none}
+.igbtn{display:inline-flex;align-items:center;gap:10px}
+.igf{display:inline-block;margin-right:14px;vertical-align:middle;color:var(--green-d)}.igf .igi{width:26px;height:26px}
