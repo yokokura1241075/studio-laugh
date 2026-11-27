@@ -93,3 +93,9 @@ img{max-width:100%;height:auto}.hs img{height:100%}
 .hero2 .hov .wrap{width:100%}.hero2 .hov .wrap>*{max-width:46%}
 .hero2 .en{color:var(--green-d)}.hero2 h1{color:var(--ink);text-shadow:none;font-size:42px}
 }
+
+.archsec{padding:0 0 46px}
+.arch{position:relative;overflow:hidden;border-radius:140px 140px 22px 22px;aspect-ratio:4/3;max-width:680px;margin:0 auto;background:var(--bg2)}
+.as{position:absolute;inset:0;opacity:0;transition:opacity 1.4s}.as.on{opacity:1}
+.as img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
+@media(min-width:760px){.arch{border-radius:260px 260px 26px 26px}}
