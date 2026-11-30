@@ -109,3 +109,9 @@ img{max-width:100%;height:auto}.hs img{height:100%}
 .igi{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round;flex:none}
 .igbtn{display:inline-flex;align-items:center;gap:10px}
 .igf{display:inline-block;margin-right:14px;vertical-align:middle;color:var(--green-d)}.igf .igi{width:26px;height:26px}
+
+.fees{list-style:none;margin:0 0 8px;padding:0;font-size:14px;color:var(--sub);line-height:1.8}
+.fees li{padding:10px 14px;margin-bottom:8px;background:var(--card);border:1px solid var(--line);border-radius:12px}
+.fees b{display:block;color:var(--ink);font-size:14px}
+.kg a{position:relative;display:block}
+.kg a::after{content:"ランクA";position:absolute;left:8px;bottom:8px;background:rgba(255,253,248,.92);color:var(--green-d);font-size:11px;font-weight:700;padding:3px 9px;border-radius:999px;letter-spacing:.04em}
