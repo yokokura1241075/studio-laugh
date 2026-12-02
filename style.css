@@ -116,3 +116,14 @@ img{max-width:100%;height:auto}.hs img{height:100%}
 .kg a{position:relative;display:block}
 .kg a::after{content:"ランクA";position:absolute;left:8px;bottom:8px;background:rgba(255,253,248,.92);color:var(--green-d);font-size:11px;font-weight:700;padding:3px 9px;border-radius:999px;letter-spacing:.04em}
 @media(min-width:760px){.studio{grid-template-columns:1fr 1fr}.studio .w,.studio .r{grid-column:auto;grid-row:auto}.studio .r img{height:auto;aspect-ratio:4/3!important;object-position:50% 60%!important}.studio img{aspect-ratio:4/3}}
+
+/* hero: landscape photo */
+.hero2{height:auto!important;min-height:0!important;padding:0!important}
+.hero2 .hs{position:relative;display:block;inset:auto}
+.hero2 .hs img{position:relative;inset:auto;width:100%;height:auto;aspect-ratio:4/3;object-fit:cover}
+.hero2 .hov{position:relative;background:none!important;padding:22px 0 0}.hero2 .en{color:var(--green-d)}.hero2 h1{color:var(--ink);text-shadow:none;font-size:26px;margin:6px 0 0}.hero2{background:var(--bg)}
+@media(min-width:760px){
+.hero2{height:560px!important;display:block;background:var(--bg2)}.hero2 .hov{position:absolute;padding:0!important}.hero2 h1{font-size:42px}
+.hero2 .hs{position:absolute;inset:0}
+.hero2 .hs img{position:absolute;left:auto;right:max(5%,calc((100% - 1040px)/2));top:40px;bottom:auto;width:min(620px,52%);height:auto;aspect-ratio:4/3;border-radius:28px;top:50%;transform:translateY(-50%)}
+}
