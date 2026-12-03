@@ -120,3 +120,4 @@ img{max-width:100%;height:auto}.hs img{height:100%}
 /* gallery: landscape only */
 #gt .slide{aspect-ratio:3/2}
 @media(min-width:760px){#gt .slide{flex-basis:48%;aspect-ratio:3/2}}
+.policy h3{margin:30px 0 6px;font-size:16px}.policy p{margin:0 0 6px}.policy .lead{margin-bottom:8px}
