@@ -11,5 +11,5 @@ var tr=document.getElementById("gt"),hold=false;
 if(tr&&!rm){tr.addEventListener("touchstart",function(){hold=true});tr.addEventListener("touchend",function(){setTimeout(function(){hold=false},4000)});tr.addEventListener("mouseenter",function(){hold=true});tr.addEventListener("mouseleave",function(){hold=false});
 setInterval(function(){if(hold)return;var w=tr.firstElementChild.offsetWidth+12;if(tr.scrollLeft+tr.clientWidth>=tr.scrollWidth-4)tr.scrollTo({left:0,behavior:"smooth"});else tr.scrollBy({left:w,behavior:"smooth"})},3500)}
 
-var GA_ID="";
+var GA_ID="G-F9NRPN022Z";
 if(GA_ID){var g=document.createElement("script");g.async=true;g.src="https://www.googletagmanager.com/gtag/js?id="+GA_ID;document.head.appendChild(g);window.dataLayer=window.dataLayer||[];window.gtag=function(){dataLayer.push(arguments)};gtag("js",new Date());gtag("config",GA_ID);document.querySelectorAll("[data-line]").forEach(function(a){a.addEventListener("click",function(){gtag("event","line_click",{link_text:(a.textContent||"").trim()})})})}
